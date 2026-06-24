@@ -1,0 +1,89 @@
+{
+  "method": "shap_tree_explainer",
+  "n_samples": 978,
+  "top_features": [
+    {
+      "feature": "roll_mean_7d",
+      "mean_abs_shap": 1.293359,
+      "vif": 11.728
+    },
+    {
+      "feature": "days_since_start",
+      "mean_abs_shap": 0.935512,
+      "vif": 147080.331
+    },
+    {
+      "feature": "lag_1",
+      "mean_abs_shap": 0.427884,
+      "vif": 1.723
+    },
+    {
+      "feature": "lag_7",
+      "mean_abs_shap": 0.271206,
+      "vif": 1.823
+    },
+    {
+      "feature": "lag_14",
+      "mean_abs_shap": 0.267114,
+      "vif": 1.421
+    },
+    {
+      "feature": "roll_std_7d",
+      "mean_abs_shap": 0.243982,
+      "vif": 8.493
+    },
+    {
+      "feature": "moon_phase",
+      "mean_abs_shap": 0.235533,
+      "vif": 1.865
+    },
+    {
+      "feature": "lag_3",
+      "mean_abs_shap": 0.17213,
+      "vif": 1.84
+    },
+    {
+      "feature": "sin_dow",
+      "mean_abs_shap": 0.140671,
+      "vif": 4.992
+    },
+    {
+      "feature": "isw_flag_7d",
+      "mean_abs_shap": 0.116597,
+      "vif": 1.848
+    },
+    {
+      "feature": "month",
+      "mean_abs_shap": 0.091285,
+      "vif": null
+    },
+    {
+      "feature": "dow",
+      "mean_abs_shap": 0.073264,
+      "vif": null
+    },
+    {
+      "feature": "cos_dow",
+      "mean_abs_shap": 0.068153,
+      "vif": 2.282
+    },
+    {
+      "feature": "roll_max_7d",
+      "mean_abs_shap": 0.054676,
+      "vif": 17.007
+    },
+    {
+      "feature": "lag_2",
+      "mean_abs_shap": 0.0,
+      "vif": 1.753
+    }
+  ],
+  "isw_flag_3d_shap": 0.0,
+  "sarimax_isw_pvalue": 1.1229550992662789e-259,
+  "isw_consistency": "inconsistent \u2014 requires investigation",
+  "high_shap_features": [
+    "roll_mean_7d",
+    "days_since_start"
+  ],
+  "shap_available": true
+}

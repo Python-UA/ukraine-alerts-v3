@@ -1,0 +1,21 @@
+{
+  "H": "H09",
+  "stack_labels": [
+    "sarima",
+    "prophet",
+    "ensemble"
+  ],
+  "ols_weights": [
+    0.8029,
+    0.0,
+    0.1971
+  ],
+  "ensemble_val_mae": 26.149,
+  "best_single_val_mae": 25.6695,
+  "h09_confirmed": false,
+  "test_metrics": {
+    "mae": 38.59691562160362,
+    "rmse": 45.71168073803188,
+    "mape": 107.14533815181015
+  }
+}

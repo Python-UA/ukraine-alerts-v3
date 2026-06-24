@@ -1,0 +1,12 @@
+{
+  "test": "Shapiro-Wilk",
+  "H": "H01",
+  "n_sample": 5000,
+  "W": 0.588578,
+  "p": 5.453673756612159e-76,
+  "skewness": 4.8855,
+  "kurtosis": 42.5048,
+  "normality_rejected": true,
+  "interpretation": "Non-normal (as expected)",
+  "consequence": "All subsequent correlations use Spearman"
+}

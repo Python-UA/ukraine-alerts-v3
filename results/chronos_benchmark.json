@@ -1,0 +1,14 @@
+{
+  "method": "stl_proxy",
+  "real_chronos": false,
+  "watermark": "\u26a0 STL PROXY \u2014 not real Chronos-2",
+  "metrics": {
+    "mae": 33.75770129949908,
+    "rmse": 41.02840201648685,
+    "mape": 93.0392470613449
+  },
+  "sarima_mae": 17.858065191040776,
+  "naive_mae": 28.804195804195803,
+  "interpretation": "Chronos \u2265 Na\u00efve: event-driven component dominates; statistical models at ceiling",
+  "predictions_saved": "results/chronos_preds.npy"
+}

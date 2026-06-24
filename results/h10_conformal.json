@@ -1,0 +1,25 @@
+{
+  "H": "H10",
+  "alpha": 0.05,
+  "n_cal": 141,
+  "global_q95": 77.6204,
+  "global_metrics": {
+    "mae": 17.858065191040776,
+    "rmse": 22.124381929772444,
+    "mape": 44.39158473406329,
+    "coverage": 1.0,
+    "interval_width": 155.2407040875344,
+    "efficiency_ratio": 2.4767846351129554
+  },
+  "adaptive_metrics": {
+    "mae": 17.858065191040776,
+    "rmse": 22.124381929772444,
+    "mape": 44.39158473406329,
+    "coverage": 0.986013986013986,
+    "interval_width": 111.55525814505556,
+    "efficiency_ratio": 1.7798060821982533
+  },
+  "h10_confirmed": true,
+  "interpretation": "H10 confirmed: coverage=1.0 >= 0.95 (conservative; test regime easier than cal)",
+  "note": "Coverage=1.0 (over-covers). Regime shift: cal set has larger residuals (mean=30.7) than test set (mean=17.9), so q95=77.6 is conservative. Conformal guarantee (coverage >= 0.95) is satisfied."
+}

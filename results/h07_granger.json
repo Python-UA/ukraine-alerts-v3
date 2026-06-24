@@ -1,0 +1,27 @@
+{
+  "H": "H07",
+  "var_lag": 10,
+  "max_granger_lag": 7,
+  "bonferroni_alpha": 0.025,
+  "n_pairs": 2,
+  "granger_pairs": {
+    "c0_causes_c1": {
+      "cause": 0,
+      "effect": 1,
+      "best_p": 0.026843,
+      "best_lag": 4,
+      "significant_bonferroni": false,
+      "significant_nominal": true
+    },
+    "c1_causes_c0": {
+      "cause": 1,
+      "effect": 0,
+      "best_p": 0.0,
+      "best_lag": 1,
+      "significant_bonferroni": true,
+      "significant_nominal": true
+    }
+  },
+  "h07_confirmed": true,
+  "frontline_to_western_p": 0.0
+}

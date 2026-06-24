@@ -1,0 +1,133 @@
+{
+  "test": "Spearman correlation",
+  "H": "H02",
+  "n_oblasts": 24,
+  "r": -0.9419,
+  "p": 6.6747968121375705e-12,
+  "expected_direction": "negative",
+  "direction_confirmed": true,
+  "significance": true,
+  "interpretation": "H02 confirmed: r=-0.942 p=0.0000 (negative, significant)",
+  "oblast_data": [
+    {
+      "oblast": "Cherkaska oblast",
+      "alert_count": 5963,
+      "frontline_km": 300.0
+    },
+    {
+      "oblast": "Chernihivska oblast",
+      "alert_count": 7348,
+      "frontline_km": 120.0
+    },
+    {
+      "oblast": "Chernivetska oblast",
+      "alert_count": 1606,
+      "frontline_km": 720.0
+    },
+    {
+      "oblast": "Dnipropetrovska oblast",
+      "alert_count": 17341,
+      "frontline_km": 120.0
+    },
+    {
+      "oblast": "Donetska oblast",
+      "alert_count": 14977,
+      "frontline_km": 0.0
+    },
+    {
+      "oblast": "Ivano-Frankivska oblast",
+      "alert_count": 1620,
+      "frontline_km": 750.0
+    },
+    {
+      "oblast": "Kharkivska oblast",
+      "alert_count": 17639,
+      "frontline_km": 40.0
+    },
+    {
+      "oblast": "Khersonska oblast",
+      "alert_count": 9365,
+      "frontline_km": 30.0
+    },
+    {
+      "oblast": "Khmelnytska oblast",
+      "alert_count": 2292,
+      "frontline_km": 600.0
+    },
+    {
+      "oblast": "Kirovohradska oblast",
+      "alert_count": 9026,
+      "frontline_km": 250.0
+    },
+    {
+      "oblast": "Kyiv City",
+      "alert_count": 4389,
+      "frontline_km": 400.0
+    },
+    {
+      "oblast": "Kyivska oblast",
+      "alert_count": 5553,
+      "frontline_km": 400.0
+    },
+    {
+      "oblast": "Lvivska oblast",
+      "alert_count": 2107,
+      "frontline_km": 800.0
+    },
+    {
+      "oblast": "Mykolaivska oblast",
+      "alert_count": 10345,
+      "frontline_km": 150.0
+    },
+    {
+      "oblast": "Odeska oblast",
+      "alert_count": 5998,
+      "frontline_km": 180.0
+    },
+    {
+      "oblast": "Poltavska oblast",
+      "alert_count": 9781,
+      "frontline_km": 200.0
+    },
+    {
+      "oblast": "Rivnenska oblast",
+      "alert_count": 2030,
+      "frontline_km": 650.0
+    },
+    {
+      "oblast": "Sumska oblast",
+      "alert_count": 11815,
+      "frontline_km": 80.0
+    },
+    {
+      "oblast": "Ternopilska oblast",
+      "alert_count": 1813,
+      "frontline_km": 700.0
+    },
+    {
+      "oblast": "Vinnytska oblast",
+      "alert_count": 3328,
+      "frontline_km": 500.0
+    },
+    {
+      "oblast": "Volynska oblast",
+      "alert_count": 2589,
+      "frontline_km": 700.0
+    },
+    {
+      "oblast": "Zakarpatska oblast",
+      "alert_count": 1423,
+      "frontline_km": 850.0
+    },
+    {
+      "oblast": "Zaporizka oblast",
+      "alert_count": 14986,
+      "frontline_km": 20.0
+    },
+    {
+      "oblast": "Zhytomyrska oblast",
+      "alert_count": 3475,
+      "frontline_km": 550.0
+    }
+  ]
+}

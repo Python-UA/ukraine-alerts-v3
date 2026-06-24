@@ -1,0 +1,31 @@
+{
+  "pipeline_version": "2.0",
+  "hypotheses_confirmed": 6,
+  "hypotheses_not_confirmed": 5,
+  "hypotheses_pending": 0,
+  "best_model_val": "lgbm",
+  "ensemble_h09": false,
+  "conformal_h10": true,
+  "outputs": {
+    "figures": [
+      "fig01_integrity.png",
+      "fig10_chronos.png",
+      "fig08_conformal.png",
+      "fig06_individual_models.png",
+      "fig04_spatial.png",
+      "fig02_descriptive.png",
+      "fig11_summary.png",
+      "fig07_model_comparison.png",
+      "fig03_stationarity.png",
+      "fig05_features.png",
+      "fig09_shap.png"
+    ],
+    "reports": [
+      "model_card.md",
+      "stage12_complete.json",
+      "summary_metrics.csv",
+      "preregistration.md",
+      "LIMITATIONS.md"
+    ]
+  }
+}

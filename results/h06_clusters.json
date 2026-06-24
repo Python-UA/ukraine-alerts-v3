@@ -1,0 +1,42 @@
+{
+  "H": "H06",
+  "silhouette_scores": {
+    "2": 0.456,
+    "3": 0.3545,
+    "4": 0.3371,
+    "5": 0.3527,
+    "6": 0.3567,
+    "7": 0.3434,
+    "8": 0.3342
+  },
+  "optimal_k": 2,
+  "optimal_silhouette": 0.456,
+  "h06_confirmed": false,
+  "cluster_labels": {
+    "Cherkaska oblast": 1,
+    "Chernihivska oblast": 1,
+    "Chernivetska oblast": 1,
+    "Dnipropetrovska oblast": 0,
+    "Donetska oblast": 0,
+    "Ivano-Frankivska oblast": 1,
+    "Kharkivska oblast": 0,
+    "Khersonska oblast": 0,
+    "Khmelnytska oblast": 1,
+    "Kirovohradska oblast": 0,
+    "Kyiv City": 1,
+    "Kyivska oblast": 1,
+    "Lvivska oblast": 1,
+    "Mykolaivska oblast": 0,
+    "Odeska oblast": 1,
+    "Poltavska oblast": 0,
+    "Rivnenska oblast": 1,
+    "Sumska oblast": 0,
+    "Ternopilska oblast": 1,
+    "Vinnytska oblast": 1,
+    "Volynska oblast": 1,
+    "Zakarpatska oblast": 1,
+    "Zaporizka oblast": 0,
+    "Zhytomyrska oblast": 1
+  },
+  "cluster_interpretation": {}
+}

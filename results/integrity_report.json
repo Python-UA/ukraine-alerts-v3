@@ -1,0 +1,168 @@
+{
+  "source1": {
+    "rows_raw": 273274,
+    "columns": [
+      "oblast",
+      "raion",
+      "hromada",
+      "level",
+      "started_at",
+      "finished_at",
+      "source"
+    ],
+    "rows_oblast_level": 130055,
+    "rows_after_dedup": 65134,
+    "duplicates_removed": 64921,
+    "luhanska_records": 1,
+    "rows_by_year": {
+      "2022": 13633,
+      "2023": 16243,
+      "2024": 21635,
+      "2025": 13355,
+      "2026": 268
+    },
+    "temporal_gaps_48h_sample": {
+      "Vinnytska oblast": [
+        "259696000000 microseconds",
+        "241335000000 microseconds",
+        "226574000000 microseconds"
+      ],
+      "Zhytomyrska oblast": [
+        "259800000000 microseconds",
+        "249828000000 microseconds",
+        "226652000000 microseconds"
+      ],
+      "Kirovohradska oblast": [
+        "354909000000 microseconds",
+        "187588000000 microseconds",
+        "180518000000 microseconds"
+      ],
+      "Ivano-Frankivska oblast": [
+        "243786000000 microseconds",
+        "247260000000 microseconds",
+        "582923000000 microseconds"
+      ],
+      "Lvivska oblast": [
+        "243956000000 microseconds",
+        "244507000000 microseconds",
+        "210159000000 microseconds"
+      ],
+      "Rivnenska oblast": [
+        "247215000000 microseconds",
+        "583014000000 microseconds",
+        "347240000000 microseconds"
+      ],
+      "Volynska oblast": [
+        "247154000000 microseconds",
+        "582926000000 microseconds",
+        "347305000000 microseconds"
+      ],
+      "Kyiv City": [
+        "329690000000 microseconds",
+        "540201000000 microseconds",
+        "330236000000 microseconds"
+      ],
+      "Ternopilska oblast": [
+        "247201000000 microseconds",
+        "582913000000 microseconds",
+        "347281000000 microseconds"
+      ],
+      "Chernihivska oblast": [
+        "184263000000 microseconds",
+        "196484000000 microseconds",
+        "327729000000 microseconds"
+      ],
+      "Kyivska oblast": [
+        "329829000000 microseconds",
+        "540128000000 microseconds",
+        "330129000000 microseconds"
+      ],
+      "Dnipropetrovska oblast": [
+        "219717000000 microseconds",
+        "191589000000 microseconds",
+        "182737000000 microseconds"
+      ],
+      "Kharkivska oblast": [
+        "196746000000 microseconds",
+        "182533000000 microseconds",
+        "174764000000 microseconds"
+      ],
+      "Khmelnytska oblast": [
+        "243900000000 microseconds",
+        "247221000000 microseconds",
+        "582885000000 microseconds"
+      ],
+      "Cherkaska oblast": [
+        "196099000000 microseconds",
+        "187505000000 microseconds",
+        "231679000000 microseconds"
+      ],
+      "Odeska oblast": [
+        "177902000000 microseconds",
+        "240437000000 microseconds",
+        "262970000000 microseconds"
+      ],
+      "Zaporizka oblast": [
+        "246919000000 microseconds"
+      ],
+      "Chernivetska oblast": [
+        "388546000000 microseconds",
+        "243929000000 microseconds",
+        "514269000000 microseconds"
+      ],
+      "Zakarpatska oblast": [
+        "388569000000 microseconds",
+        "243798000000 microseconds",
+        "514316000000 microseconds"
+      ],
+      "Sumska oblast": [
+        "234524000000 microseconds",
+        "183617000000 microseconds",
+        "266462000000 microseconds"
+      ],
+      "Poltavska oblast": [
+        "183054000000 microseconds",
+        "231837000000 microseconds",
+        "265335000000 microseconds"
+      ],
+      "Mykolaivska oblast": [
+        "233223000000 microseconds",
+        "172983000000 microseconds",
+        "181471000000 microseconds"
+      ],
+      "Donetska oblast": [
+        "394246000000 microseconds",
+        "181574000000 microseconds",
+        "252162000000 microseconds"
+      ],
+      "Khersonska oblast": [
+        "1562589000000 microseconds",
+        "10241543000000 microseconds",
+        "188383000000 microseconds"
+      ]
+    }
+  },
+  "source2": {
+    "rows_raw": 101869,
+    "columns": [
+      "region",
+      "started_at",
+      "finished_at",
+      "naive"
+    ],
+    "naive_true_count": 5020,
+    "naive_true_pct": 4.93,
+    "rows_oblast_level": 101869,
+    "rows_after_dedup": 101499,
+    "rows_by_year": {
+      "2022": 15241,
+      "2023": 18995,
+      "2024": 25033,
+      "2025": 24609,
+      "2026": 17621
+    }
+  },
+  "cross": {
+    "row_ratio_s1_s2": 1.277
+  }
+}

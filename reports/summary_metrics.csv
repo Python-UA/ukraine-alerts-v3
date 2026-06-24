@@ -1,0 +1,16 @@
+model,split,MAE,RMSE,MAPE,coverage,interval_width
+naive,val,34.3636,42.6929,47.46,,
+naive,test,28.8042,35.1704,52.05,,
+ets,val,26.6864,34.1682,39.15,,
+ets,test,45.3561,51.6101,120.87,,
+sarima,val,26.3491,33.7444,39.72,,
+sarima,test,17.8581,22.1244,44.39,,
+sarimax,val,26.434,33.7966,39.84,,
+sarimax,test,17.8588,22.124,44.39,,
+lgbm,val,25.6695,33.0165,37.58,,
+lgbm,test,36.757,43.2432,102.14,,
+prophet,val,28.3341,35.729,39.05,,
+prophet,test,31.1519,39.1616,87.57,,
+ensemble,test,38.5969,45.7117,107.15,,
+ensemble+conformal,test,17.8581,22.1244,44.39,1.0,155.2407
+stl_proxy,test,33.7577,41.0284,93.04,,

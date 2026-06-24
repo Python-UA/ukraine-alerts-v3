@@ -1,0 +1,10 @@
+{
+  "I": 0.090167,
+  "p_sim": 0.7618,
+  "z_score": -0.0,
+  "n_permutations": 999,
+  "mean_sim_I": 0.090167,
+  "H": "H04",
+  "h04_confirmed": false,
+  "interpretation": "H04 not confirmed: I=0.090  p_sim=0.7618"
+}
